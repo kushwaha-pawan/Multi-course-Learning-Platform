@@ -1,0 +1,33 @@
+.orbit-wrapper {
+  position: relative;
+  width: 150px;
+  height: 150px;
+  margin: auto;
+}
+
+.orbit {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  animation: orbit-spin 4s linear infinite;
+}
+
+.question-mark {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: white;
+  text-shadow: 0 0 10px #ff0033, 0 0 20px #ff0033;
+}
+
+@keyframes orbit-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
